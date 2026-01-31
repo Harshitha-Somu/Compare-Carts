@@ -1,50 +1,72 @@
 # CompareCarts 🛒
 
-CompareCarts is a MERN stack web application that helps users share and read
-honest product reviews based on real usage, not fake or sponsored content.
+CompareCarts is a full-stack MERN web application designed to help users share and explore genuine product reviews based on real-world experiences. The platform promotes transparency by allowing users to post honest feedback and browse reviews across multiple product categories.
+
+---
 
 ## 🚀 Features
-- User authentication (JWT)
-- Post and browse product reviews
-- Category-wise filtering
-- Real user experiences
-- Clean and responsive UI
+
+- Secure user authentication using JWT
+- Create, view, and browse product reviews
+- Category-based review filtering
+- Clean and responsive user interface
+- Scalable backend API for future feature expansion
+
+---
 
 ## 🛠 Tech Stack
-- Frontend: React + Vite
-- Backend: Node.js, Express
-- Database: MongoDB Atlas
-- Authentication: JWT
+
+**Frontend:** React + Vite  
+**Backend:** Node.js, Express  
+**Database:** MongoDB Atlas  
+**Authentication:** JSON Web Tokens (JWT)
+
+---
 
 ## 📁 Project Structure
+
+```
 compare-carts/
 │── client/   # React frontend
-│── server/   # Node + Express backend
+│── server/   # Node.js + Express backend
+```
 
----Front End---
+---
+
+## ⚙️ Installation & Setup
+
+### Frontend
+```bash
 cd client
 npm install
 npm run dev
+```
 
----Back End---
+### Backend
+```bash
 cd server
 npm install
 npm run dev
+```
 
+---
+
+## 🎯 Project Goals
+
+- Encourage authentic and user-driven product feedback  
+- Provide a simple and intuitive platform for comparing real user experiences  
+- Demonstrate full-stack web development using the MERN architecture  
+
+---
 
 👩‍💻 Team
 
+Harshitha – Frontend Developer 
+
 Deepthi Singanapudi – Full Stack Developer
 
-Harshitha – Frontend Developer
+---
 
+## 📌 Note
 
-📌 Note
-
-This project was built as part of academic and self-learning work.
-
-Then:
-```bash
-git add README.md
-git commit -m "Add project README"
-git push
+This project was developed as part of academic learning and personal skill development in modern web technologies.
